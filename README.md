@@ -1,3 +1,4 @@
+# Estudiante: Jenifer Cardenas Aguilera
 # Deep Learning – Semana 1  
 ## Ejercicio práctico: Entiende una neurona en 15 minutos (Red 'vainilla')
 
